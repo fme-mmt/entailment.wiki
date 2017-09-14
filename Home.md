@@ -11,6 +11,11 @@ Welcome to the entailment wiki!
 
 * [Johan Bos](http://csli-lilt.stanford.edu/ojs/index.php/LiLT/article/view/4)
 
+### Book
+I got a copy of this classic from P. Blackburn and J. Bos from the UPC library:
+[Representation and Inference for Natural Language](http://www.let.rug.nl/bos/comsem/book1.html)
+
+
 #### On Interactive Fiction (= IF)
 * [An example using GF as the NL engine](https://github.com/lessrest/maze.land/blob/master/kosmos/README.md)
 * It refers to [Programming Interactive Worlds with Linear Logic](https://www.cs.cmu.edu/%7Ecmartens/thesis/),
