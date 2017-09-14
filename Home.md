@@ -10,3 +10,8 @@ Welcome to the entailment wiki!
 * [Natural Logic for Textual Inference](https://nlp.stanford.edu/pubs/natlog-wtep07.pdf)
 
 * [Johan Bos](http://csli-lilt.stanford.edu/ojs/index.php/LiLT/article/view/4)
+
+#### On Interactive Fiction (= IF)
+* [An example using GF as the NL engine](https://github.com/lessrest/maze.land/blob/master/kosmos/README.md)
+* It refers to [Programming Interactive Worlds with Linear Logic](https://www.cs.cmu.edu/%7Ecmartens/thesis/),
+where *Linear Logic* is used to drive IF.
