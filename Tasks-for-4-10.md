@@ -1,6 +1,6 @@
 * (Xavi & Raul):
    - Use of `graphviz` python bindings to render syntactic trees
-   - Contribute code to analyse english sentences as NLTK trees
+   - Contribute code to analyse english sentences as **NLTK** trees
    - Same for rendering trees (see above)
 
 * (Gerard & Alejandro)
