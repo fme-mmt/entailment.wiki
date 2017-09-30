@@ -22,6 +22,7 @@ Welcome to the entailment wiki!
 ### Book
 I got a copy of this classic from P. Blackburn and J. Bos from the UPC library:
 [Representation and Inference for Natural Language](http://www.let.rug.nl/bos/comsem/book1.html)
+The book can be downloaded from the following link: http://www.coli.uni-saarland.de/publikationen/softcopies/Blackburn:1997:RIN.pdf
 
 
 #### On Interactive Fiction (= IF)
