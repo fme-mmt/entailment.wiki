@@ -11,6 +11,14 @@ Welcome to the entailment wiki!
 
 * [Johan Bos](http://csli-lilt.stanford.edu/ojs/index.php/LiLT/article/view/4)
 
+* https://arxiv.org/pdf/1707.01890.pdf
+
+* https://www.ida.liu.se/~729A15/mtrl/Lester_et_al.pdf
+
+* https://nlp.stanford.edu/projects/snli/
+
+* [Daoudclarke's experiment] https://github.com/daoudclarke/rte-experiment
+
 ### Book
 I got a copy of this classic from P. Blackburn and J. Bos from the UPC library:
 [Representation and Inference for Natural Language](http://www.let.rug.nl/bos/comsem/book1.html)
