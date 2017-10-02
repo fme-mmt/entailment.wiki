@@ -19,6 +19,8 @@ Welcome to the entailment wiki!
 
 * [Daoudclarke's experiment] https://github.com/daoudclarke/rte-experiment
 
+* [Introduction to Lambda calculus by Raúl Rojas](http://www.inf.fu-berlin.de/lehre/WS03/alpi/lambda.pdf)
+
 ### Book
 I got a copy of this classic from P. Blackburn and J. Bos from the UPC library:
 [Representation and Inference for Natural Language](http://www.let.rug.nl/bos/comsem/book1.html)
