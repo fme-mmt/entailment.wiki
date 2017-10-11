@@ -9,4 +9,4 @@ http://docs.python-guide.org/en/latest/dev/virtualenvs/
 * Spacy
 * NLTK
 * jupyter
-* PyLog
+* [Logpy](https://github.com/logpy/logpy/tree/master/kanren)
