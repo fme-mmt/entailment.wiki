@@ -5,5 +5,4 @@ Semantic:
   * Implement tree to First Order Formula
 
 Kanren:
- * See about automatic reasoning (see references)
-  
+ * See about automatic reasoning (see [Negation-in-Logic-Languages](http://Negation-in-Logic-Languages))  
