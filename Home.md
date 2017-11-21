@@ -15,6 +15,8 @@ Welcome to the entailment wiki!
 
 * https://www.ida.liu.se/~729A15/mtrl/Lester_et_al.pdf
 
+* [Handy package containing different approaches] http://meta-guide.com/software-meta-guide/100-best-github-textual-entailment 
+
 * https://nlp.stanford.edu/projects/snli/
 
 * [Daoudclarke's experiment] https://github.com/daoudclarke/rte-experiment
