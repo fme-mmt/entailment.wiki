@@ -30,6 +30,8 @@ I got a copy of this classic from P. Blackburn and J. Bos from the UPC library:
 [Representation and Inference for Natural Language](http://www.let.rug.nl/bos/comsem/book1.html)
 The book can be downloaded from the following link: http://www.coli.uni-saarland.de/publikationen/softcopies/Blackburn:1997:RIN.pdf
 
+And to build up on the provided content referring to lambda calculus the following will render adequate: http://disi.unitn.it/~bernardi/Courses/LSNL/Slides/slides_lambda.pdf
+
 
 #### On Interactive Fiction (= IF)
 * [An example using GF as the NL engine](https://github.com/lessrest/maze.land/blob/master/kosmos/README.md)
